@@ -1,0 +1,2 @@
+git config --global user.name andreapsantos
+git config --global user.email bruceandresantos@gmail.com
