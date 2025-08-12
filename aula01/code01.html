@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>minha primeira Área de desenho</title>
+</head>
+
+<body>
+    <h1>computação Grafica - aula 1</h1>
+    <!-- nossa tela de desenho -->
+    <canvas id="areaDesenho" width="800" height="600" style="border: 2px solid #333;">seu navegador não suporta
+        canvas</canvas>
+    <!-- informações da tela  -->
+    <p>Dimensões: 800 x 600 pixels
+        <script>
+            // obter referência do canvas
+            const canvas = document.getElementByid('areaDesenho');
+            const ctx = canvas.getcontext('2d');
+// confirmar dimenções
+console.log('largura:', canvas.width);
+console.log('altura', canvas. height);
+console.log('contexto obtido:', ctx);
+        </script>
+    </p>
+</body>
+
+</html>
